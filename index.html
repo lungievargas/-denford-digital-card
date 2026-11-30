@@ -3,311 +3,515 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="theme-color" content="#a71920">
+<meta name="theme-color" content="#d61f26">
 <title>Denford Paradza | Redhill Risk Solutions</title>
 <style>
-:root {
-  --red: #a71920;
-  --red-dark: #871218;
-  --dark: #202124;
-  --muted: #6b6e75;
-  --border: #ececef;
-  --soft-red: #fdf1f1;
-}
-* { box-sizing: border-box; }
-body {
-  margin: 0;
-  min-height: 100vh;
-  padding: 36px 16px;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, Helvetica, sans-serif;
-  color: var(--dark);
-  background: linear-gradient(145deg, #eceef2 0%, #ffffff 55%, #f6eaea 100%);
-}
-.card {
-  width: 100%;
-  max-width: 430px;
-  background: #ffffff;
-  border-radius: 22px;
-  overflow: hidden;
-  box-shadow: 0 20px 55px rgba(32, 33, 36, 0.14);
-  border: 1px solid rgba(0, 0, 0, 0.04);
-}
-.top {
-  height: 8px;
-  background: var(--red);
-}
-.content {
-  padding: 32px 28px 28px;
-  text-align: center;
-}
-.brand-header {
-  display: flex;
-  justify-content: center;
-  align-items: center;
-}
-.brand-logo {
-  max-width: 245px;
-  width: 100%;
-  height: auto;
-  max-height: 76px;
-  object-fit: contain;
-  display: block;
-}
-.line {
-  width: 52px;
-  height: 3px;
-  border-radius: 999px;
-  background: var(--red);
-  margin: 22px auto;
-}
-h1 {
-  font-size: 26px;
-  font-weight: 700;
-  letter-spacing: -0.3px;
-  margin: 0 0 6px;
-}
-.role {
-  color: var(--red);
-  font-weight: 700;
-  font-size: 12px;
-  letter-spacing: 1.6px;
-  text-transform: uppercase;
-}
-.company {
-  margin-top: 6px;
-  font-size: 13.5px;
-  color: var(--muted);
-}
-.details {
-  text-align: left;
-  margin: 26px 0 22px;
-  border-top: 1px solid var(--border);
-}
-.detail {
-  display: flex;
-  gap: 14px;
-  padding: 13px 0;
-  border-bottom: 1px solid var(--border);
-  align-items: flex-start;
-}
-.symbol {
-  width: 34px;
-  height: 34px;
-  flex-shrink: 0;
-  border-radius: 50%;
-  background: var(--soft-red);
-  color: var(--red);
-  display: grid;
-  place-items: center;
-  font-size: 14px;
-  font-weight: 700;
-}
-.detail small {
-  display: block;
-  color: var(--muted);
-  font-size: 10px;
-  font-weight: 700;
-  text-transform: uppercase;
-  letter-spacing: 1.1px;
-  margin-bottom: 4px;
-}
-.detail a, .detail p {
-  margin: 0;
-  color: var(--dark);
-  font-size: 13.5px;
-  line-height: 1.55;
-  text-decoration: none;
-  overflow-wrap: anywhere;
-}
-.detail a:hover {
-  color: var(--red);
-  text-decoration: underline;
-}
-.actions {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 10px;
-}
-.btn {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  gap: 2px;
-  min-height: 48px;
-  padding: 11px 10px;
-  border-radius: 10px;
-  text-decoration: none;
-  font-family: inherit;
-  font-weight: 700;
-  font-size: 12px;
-  text-align: center;
-  border: 1.5px solid var(--red);
-  color: var(--red);
-  background: #ffffff;
-  cursor: pointer;
-  transition: background-color 0.15s ease, color 0.15s ease, transform 0.1s ease;
-}
-.btn:hover {
-  background: var(--soft-red);
-}
-.btn:active {
-  transform: scale(0.99);
-}
-.btn.primary {
-  color: #ffffff;
-  background: var(--red);
-}
-.btn.primary:hover {
-  background: var(--red-dark);
-  border-color: var(--red-dark);
-}
-.btn span {
-  font-size: 10.5px;
-  font-weight: 600;
-  opacity: 0.92;
-  letter-spacing: 0.2px;
-}
-.footer {
-  padding: 18px;
-  text-align: center;
-  background: var(--dark);
-  color: #cccccc;
-  font-size: 10px;
-  letter-spacing: 1.2px;
-  line-height: 1.6;
-}
-.footer strong {
-  color: #ffffff;
-  font-size: 11px;
-}
+  :root {
+    --red: #d61f26;
+    --red-deep: #b3141b;
+    --red-soft: #e93b42;
+    --charcoal: #3b3d40;
+    --slate: #7e8287;
+    --border: #e6e8eb;
+    --bg-page: #222426;
+  }
+
+  * {
+    box-sizing: border-box;
+  }
+
+  body {
+    margin: 0;
+    min-height: 100vh;
+    padding: 28px 16px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 16px;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, Helvetica, sans-serif;
+    background: var(--bg-page);
+    color: var(--charcoal);
+  }
+
+  .banner-wrapper {
+    width: 100%;
+    max-width: 1060px;
+    background: #ffffff;
+    box-shadow: 0 22px 55px rgba(0, 0, 0, 0.45);
+    overflow: hidden;
+  }
+
+  .banner {
+    position: relative;
+    display: grid;
+    grid-template-columns: 37% 14% 25% 24%;
+    min-height: 255px;
+    background: #ffffff;
+  }
+
+  /* Left: Umbrellas + SOLID COVER */
+  .left-zone {
+    position: relative;
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    padding: 18px 16px 18px 0;
+    background: #d9dce0;
+  }
+
+  .umbrella-bg {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+
+  .tagline-box {
+    position: relative;
+    z-index: 2;
+    text-align: left;
+    line-height: 0.95;
+    user-select: none;
+  }
+
+  .solid-cover {
+    font-weight: 900;
+    font-size: clamp(28px, 3.3vw, 44px);
+    letter-spacing: -0.8px;
+    color: var(--red);
+    text-transform: uppercase;
+    text-shadow:
+      0 2px 10px rgba(255, 255, 255, 0.92),
+      0 0 18px rgba(255, 255, 255, 0.85);
+  }
+
+  .every-step {
+    display: block;
+    margin-top: 6px;
+    font-family: "Bradley Hand", "Comic Sans MS", "Segoe Script", cursive;
+    font-weight: 700;
+    font-size: clamp(15px, 1.65vw, 22px);
+    line-height: 1.05;
+    color: #1f2022;
+    text-shadow:
+      0 1px 8px rgba(255, 255, 255, 0.95),
+      0 0 14px rgba(255, 255, 255, 0.9);
+  }
+
+  /* Center-left: Red faceted ribbon / triangle divider */
+  .divider-zone {
+    position: relative;
+    min-height: 255px;
+    overflow: hidden;
+  }
+
+  .divider-svg {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    display: block;
+  }
+
+  /* Center-right: Redhill logo */
+  .brand-zone {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px 14px;
+    background: #ffffff;
+  }
+
+  .brand-lockup {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+  }
+
+  .brand-mark {
+    width: 54px;
+    height: 62px;
+    flex-shrink: 0;
+  }
+
+  .brand-text {
+    text-align: left;
+    line-height: 1.05;
+  }
+
+  .brand-name {
+    font-size: clamp(20px, 2.1vw, 28px);
+    font-weight: 800;
+    letter-spacing: 0.4px;
+    color: var(--red);
+  }
+
+  .brand-sub {
+    margin-top: 3px;
+    font-size: clamp(13px, 1.35vw, 18px);
+    font-weight: 500;
+    letter-spacing: 2.2px;
+    color: var(--red);
+    text-transform: uppercase;
+  }
+
+  /* Right: Contact details */
+  .contact-zone {
+    position: relative;
+    background: #ffffff;
+    padding: 18px 20px 18px 22px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    box-shadow: -10px 0 18px -12px rgba(0, 0, 0, 0.14);
+  }
+
+  .person-name {
+    margin: 0;
+    font-size: clamp(18px, 1.75vw, 23px);
+    font-weight: 700;
+    color: #8c8f94;
+    line-height: 1.15;
+  }
+
+  .person-role {
+    margin: 2px 0 12px;
+    font-size: clamp(12.5px, 1.15vw, 15px);
+    font-weight: 500;
+    color: var(--red);
+  }
+
+  .info-list {
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+    font-size: 11.5px;
+    line-height: 1.35;
+    color: var(--slate);
+  }
+
+  .info-row {
+    display: flex;
+    align-items: flex-start;
+    gap: 7px;
+  }
+
+  .info-row.inline-pair {
+    flex-wrap: wrap;
+    gap: 6px 12px;
+  }
+
+  .item-group {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+  }
+
+  .ico {
+    width: 14px;
+    height: 14px;
+    flex-shrink: 0;
+    margin-top: 1px;
+    color: #8c8f94;
+  }
+
+  .info-list a {
+    color: var(--slate);
+    text-decoration: none;
+  }
+
+  .info-list a:hover {
+    color: var(--red);
+    text-decoration: underline;
+  }
+
+  .sep {
+    color: #9aa0a6;
+    margin: 0 2px;
+  }
+
+  /* Optional interactive action bar below banner */
+  .action-bar {
+    width: 100%;
+    max-width: 1060px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    justify-content: center;
+  }
+
+  .action-btn {
+    padding: 9px 16px;
+    border-radius: 6px;
+    border: 1px solid rgba(255, 255, 255, 0.16);
+    background: #2f3236;
+    color: #ffffff;
+    font-family: inherit;
+    font-size: 12.5px;
+    font-weight: 600;
+    text-decoration: none;
+    cursor: pointer;
+    transition: background-color 0.15s ease, border-color 0.15s ease;
+  }
+
+  .action-btn:hover {
+    background: #3d4147;
+  }
+
+  .action-btn.primary {
+    background: var(--red);
+    border-color: var(--red);
+  }
+
+  .action-btn.primary:hover {
+    background: var(--red-deep);
+  }
+
+  @media (max-width: 900px) {
+    .banner {
+      grid-template-columns: 1fr 1fr;
+    }
+
+    .divider-zone {
+      min-height: 120px;
+    }
+  }
+
+  @media (max-width: 600px) {
+    .banner {
+      grid-template-columns: 1fr;
+    }
+
+    .left-zone {
+      min-height: 190px;
+      justify-content: center;
+      padding: 20px;
+    }
+
+    .divider-zone {
+      display: none;
+    }
+
+    .contact-zone {
+      box-shadow: none;
+      border-top: 1px solid var(--border);
+      padding: 20px;
+    }
+  }
+
+  @media print {
+    body {
+      background: #ffffff;
+      padding: 0;
+    }
+    .banner-wrapper {
+      box-shadow: none;
+      max-width: 100%;
+    }
+    .action-bar {
+      display: none;
+    }
+  }
 </style>
 </head>
 <body>
 
-<main class="card">
-  <div class="top"></div>
+  <div class="banner-wrapper">
+    <section class="banner" aria-label="Redhill Risk Solutions Banner">
+      <!-- Left Umbrella & Tagline Zone -->
+      <div class="left-zone">
+        <svg class="umbrella-bg" viewBox="0 0 420 260" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+          <defs>
+            <radialGradient id="redUmbGrad" cx="45%" cy="35%" r="65%">
+              <stop offset="0%" stop-color="#f03840"/>
+              <stop offset="65%" stop-color="#cc1920"/>
+              <stop offset="100%" stop-color="#8d0d13"/>
+            </radialGradient>
+            <radialGradient id="whiteUmbGrad" cx="45%" cy="30%" r="70%">
+              <stop offset="0%" stop-color="#ffffff"/>
+              <stop offset="75%" stop-color="#e5e7ea"/>
+              <stop offset="100%" stop-color="#b6bac0"/>
+            </radialGradient>
+          </defs>
 
-  <section class="content">
-    <div class="brand-header">
-      <img
-        src="Redhill-Logo-web.png"
-        alt="Redhill Risk Solutions"
-        class="brand-logo"
-      >
-    </div>
+          <!-- Background white umbrellas -->
+          <g stroke="#b8bcc2" stroke-width="1.2">
+            <circle cx="55" cy="35" r="58" fill="url(#whiteUmbGrad)"/>
+            <circle cx="155" cy="25" r="56" fill="url(#whiteUmbGrad)"/>
+            <circle cx="255" cy="30" r="55" fill="url(#whiteUmbGrad)"/>
+            <circle cx="35" cy="125" r="60" fill="url(#whiteUmbGrad)"/>
+            <circle cx="245" cy="115" r="58" fill="url(#whiteUmbGrad)"/>
+            <circle cx="60" cy="220" r="62" fill="url(#whiteUmbGrad)"/>
+            <circle cx="165" cy="225" r="60" fill="url(#whiteUmbGrad)"/>
+            <circle cx="265" cy="215" r="58" fill="url(#whiteUmbGrad)"/>
+          </g>
 
-    <div class="line"></div>
+          <!-- Rib lines on select white umbrellas -->
+          <g stroke="#c6cacf" stroke-width="1" fill="none">
+            <line x1="155" y1="25" x2="115" y2="-15"/>
+            <line x1="155" y1="25" x2="195" y2="-15"/>
+            <line x1="165" y1="225" x2="120" y2="270"/>
+            <line x1="165" y1="225" x2="210" y2="270"/>
+          </g>
 
-    <h1>Denford Paradza</h1>
-    <div class="role">Managing Director</div>
-    <div class="company">Redhill Risk Solutions</div>
+          <!-- Featured Red Umbrella -->
+          <g transform="translate(132, 130)">
+            <path d="M 0 -64 C 38 -64, 66 -34, 68 4 C 46 -4, 23 -4, 0 6 C -23 -4, -46 -4, -68 4 C -66 -34, -38 -64, 0 -64 Z"
+                  fill="url(#redUmbGrad)" stroke="#7c0a0f" stroke-width="1.2"/>
+            <path d="M 0 -64 L 0 6 M 0 -64 L -34 -2 M 0 -64 L 34 -2"
+                  stroke="#9c1016" stroke-width="1.1" fill="none"/>
+            <path d="M 0 6 L 0 42 C 0 52, -14 52, -14 43"
+                  stroke="#6e7175" stroke-width="3.2" stroke-linecap="round" fill="none"/>
+          </g>
+        </svg>
 
-    <div class="details">
-      <div class="detail">
-        <div class="symbol">☎</div>
-        <div>
-          <small>Mobile</small>
-          <a href="tel:+26777515013">+267 77 515 013</a><br>
-          <a href="tel:+26774198602">+267 74 198 602</a>
+        <div class="tagline-box">
+          <div class="solid-cover">
+            SOLID<br>
+            COVER
+          </div>
+          <span class="every-step">
+            Every step of<br>
+            the way
+          </span>
         </div>
       </div>
 
-      <div class="detail">
-        <div class="symbol">▣</div>
-        <div>
-          <small>Office</small>
-          <a href="tel:+2673116982">+267 311 6982</a><br>
-          <a href="tel:+2673116981">+267 311 6981</a>
+      <!-- Center-Left Red Geometric / Triangle Ribbon -->
+      <div class="divider-zone">
+        <svg class="divider-svg" viewBox="0 0 150 260" preserveAspectRatio="none" aria-hidden="true">
+          <!-- Main red wedge -->
+          <polygon points="0,0 135,0 68,260 26,260" fill="#d61f26"/>
+          <!-- Faceted triangular pattern -->
+          <polygon points="18,0 56,0 37,52" fill="#e63940" opacity="0.65"/>
+          <polygon points="56,0 94,0 75,52" fill="#b8141b" opacity="0.55"/>
+          <polygon points="94,0 135,0 112,52" fill="#ea474e" opacity="0.5"/>
+          <polygon points="37,52 75,52 56,104" fill="#c4181f" opacity="0.6"/>
+          <polygon points="75,52 112,52 93,104" fill="#e84148" opacity="0.55"/>
+          <polygon points="24,104 56,104 40,156" fill="#e5373e" opacity="0.5"/>
+          <polygon points="56,104 93,104 74,156" fill="#b51219" opacity="0.55"/>
+          <polygon points="28,156 54,260 26,260" fill="#c71920" opacity="0.65"/>
+          <!-- Crisp red diagonal accent bar -->
+          <polygon points="24,148 36,148 68,260 54,260" fill="#d61f26"/>
+        </svg>
+      </div>
+
+      <!-- Center-Right Redhill Logo -->
+      <div class="brand-zone">
+        <div class="brand-lockup">
+          <svg class="brand-mark" viewBox="0 0 64 74" aria-hidden="true">
+            <!-- Stylized Redhill 'A' / Peak mark -->
+            <polygon points="32,4 58,68 42,68 32,40 22,68 6,68" fill="#d61f26"/>
+            <polygon points="32,16 40,36 24,36" fill="#ffffff"/>
+          </svg>
+          <div class="brand-text">
+            <div class="brand-name">REDHILL</div>
+            <div class="brand-sub">RISK<br>SOLUTIONS</div>
+          </div>
         </div>
       </div>
 
-      <div class="detail">
-        <div class="symbol">✉</div>
-        <div>
-          <small>Email</small>
-          <a href="mailto:denford@redhill.co.bw">denford@redhill.co.bw</a>
+      <!-- Right Contact Column -->
+      <div class="contact-zone">
+        <h1 class="person-name">Denford Paradza</h1>
+        <div class="person-role">Managing Director</div>
+
+        <div class="info-list">
+          <div class="info-row">
+            <svg class="ico" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M12 3 3 10v11h6v-6h6v6h6V10L12 3z"/>
+            </svg>
+            <div>
+              Plot 28562, Unit F12<br>
+              Fairgrounds Mall<br>
+              Gaborone, Botswana
+            </div>
+          </div>
+
+          <div class="info-row inline-pair">
+            <span class="item-group">
+              <svg class="ico" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1.1-.3 1.2.4 2.5.6 3.8.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1C10.6 21 3 13.4 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.6.6 3.8.1.4 0 .8-.3 1.1l-2.2 1.9z"/>
+              </svg>
+              <a href="tel:+2673116982">+267 311 6982</a>
+            </span>
+
+            <span class="item-group">
+              <svg class="ico" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M19 8H5c-1.7 0-3 1.3-3 3v6h4v4h12v-4h4v-6c0-1.7-1.3-3-3-3zm-3 11H8v-5h8v5zm3-6c-.6 0-1-.4-1-1s.4-1 1-1 1 .4 1 1-.4 1-1 1zM18 3H6v4h12V3z"/>
+              </svg>
+              <a href="tel:+2673116981">+267 311 6981</a>
+            </span>
+          </div>
+
+          <div class="info-row inline-pair">
+            <span class="item-group">
+              <svg class="ico" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M17 1.01 7 1c-1.1 0-2 .9-2 2v18c0 1.1.9 2 2 2h10c1.1 0 2-.9 2-2V3c0-1.1-.9-1.99-2-1.99zM17 19H7V5h10v14z"/>
+              </svg>
+              <a href="tel:+26774198602">+267 74 198 602</a>
+              <span class="sep">/</span>
+              <a href="tel:+26777515013">+267 77 515 013</a>
+            </span>
+          </div>
+
+          <div class="info-row">
+            <svg class="ico" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M2.01 21 23 12 2.01 3 2 10l15 2-15 2 .01 7z"/>
+            </svg>
+            <a href="mailto:denford@redhill.co.bw">denford@redhill.co.bw</a>
+          </div>
+
+          <div class="info-row">
+            <svg class="ico" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20zm6.9 6h-3a12.7 12.7 0 0 0-1.4-3.6A8.03 8.03 0 0 1 18.9 8zM12 4c.8 1.1 1.5 2.5 1.9 4h-3.8c.4-1.5 1.1-2.9 1.9-4zM4.2 14a8.2 8.2 0 0 1 0-4h3.4a14.4 14.4 0 0 0 0 4H4.2zm.9 2h3a12.7 12.7 0 0 0 1.4 3.6A8.03 8.03 0 0 1 5.1 16zm3-8h-3a8.03 8.03 0 0 1 4.4-3.6A12.7 12.7 0 0 0 8.1 8zM12 20c-.8-1.1-1.5-2.5-1.9-4h3.8c-.4 1.5-1.1 2.9-1.9 4zm2.3-6H9.7a12.5 12.5 0 0 1 0-4h4.6a12.5 12.5 0 0 1 0 4zm.2 5.6A12.7 12.7 0 0 0 15.9 16h3a8.03 8.03 0 0 1-4.4 3.6zM16.4 14a14.4 14.4 0 0 0 0-4h3.4a8.2 8.2 0 0 1 0 4h-3.4z"/>
+            </svg>
+            <a href="https://www.redhill.co.bw" target="_blank" rel="noopener noreferrer">www.redhill.co.bw</a>
+          </div>
         </div>
       </div>
+    </section>
+  </div>
 
-      <div class="detail">
-        <div class="symbol">◎</div>
-        <div>
-          <small>Website</small>
-          <a href="https://www.redhill.co.bw" target="_blank" rel="noopener noreferrer">www.redhill.co.bw</a>
-        </div>
-      </div>
+  <div class="action-bar">
+    <a class="action-btn primary" href="tel:+26774198602">Call +267 74 198 602</a>
+    <a class="action-btn primary" href="tel:+26777515013">Call +267 77 515 013</a>
+    <a class="action-btn" href="https://wa.me/26774198602" target="_blank" rel="noopener noreferrer">WhatsApp</a>
+    <a class="action-btn" href="mailto:denford@redhill.co.bw">Email</a>
+    <button class="action-btn" type="button" onclick="saveContact()">Save Contact (.vcf)</button>
+  </div>
 
-      <div class="detail">
-        <div class="symbol">⌖</div>
-        <div>
-          <small>Office Address</small>
-          <p>Plot 28562, Unit F12, Fairgrounds Mall,<br>
-          Gaborone, Botswana</p>
-        </div>
-      </div>
-    </div>
+  <script>
+    function saveContact() {
+      const vcard = [
+        "BEGIN:VCARD",
+        "VERSION:3.0",
+        "N:Paradza;Denford;;;",
+        "FN:Denford Paradza",
+        "ORG:Redhill Risk Solutions",
+        "TITLE:Managing Director",
+        "TEL;TYPE=CELL,VOICE:+26774198602",
+        "TEL;TYPE=CELL,VOICE:+26777515013",
+        "TEL;TYPE=WORK,VOICE:+2673116982",
+        "TEL;TYPE=WORK,VOICE:+2673116981",
+        "EMAIL:denford@redhill.co.bw",
+        "URL:https://www.redhill.co.bw",
+        "ADR;TYPE=WORK:;;Plot 28562 Unit F12 Fairgrounds Mall;Gaborone;;;Botswana",
+        "END:VCARD"
+      ].join("\r\n");
 
-    <div class="actions">
-      <a class="btn primary" href="tel:+26777515013">
-        Call Mobile 1
-        <span>+267 77 515 013</span>
-      </a>
-      <a class="btn primary" href="tel:+26774198602">
-        Call Mobile 2
-        <span>+267 74 198 602</span>
-      </a>
-      <a class="btn" href="https://wa.me/26774198602" target="_blank" rel="noopener noreferrer">
-        WhatsApp
-      </a>
-      <a class="btn" href="mailto:denford@redhill.co.bw">
-        Send Email
-      </a>
-      <button class="btn primary" type="button" onclick="saveContact()" style="grid-column: 1 / -1;">
-        Save Contact (.vcf)
-      </button>
-    </div>
-  </section>
-
-  <footer class="footer">
-    <strong>REDHILL RISK SOLUTIONS</strong><br>
-    Made Just For You.
-  </footer>
-</main>
-
-<script>
-function saveContact() {
-  const vcard = [
-    "BEGIN:VCARD",
-    "VERSION:3.0",
-    "N:Paradza;Denford;;;",
-    "FN:Denford Paradza",
-    "ORG:Redhill Risk Solutions",
-    "TITLE:Managing Director",
-    "TEL;TYPE=CELL,VOICE:+26777515013",
-    "TEL;TYPE=CELL,VOICE:+26774198602",
-    "TEL;TYPE=WORK,VOICE:+2673116982",
-    "TEL;TYPE=WORK,VOICE:+2673116981",
-    "EMAIL:denford@redhill.co.bw",
-    "URL:https://www.redhill.co.bw",
-    "ADR;TYPE=WORK:;;Plot 28562 Unit F12 Fairgrounds Mall;Gaborone;;;Botswana",
-    "END:VCARD"
-  ].join("\r\n");
-
-  const blob = new Blob([vcard], {
-    type: "text/vcard;charset=utf-8"
-  });
-  const url = URL.createObjectURL(blob);
-  const link = document.createElement("a");
-  link.href = url;
-  link.download = "Denford-Paradza.vcf";
-  link.click();
-  URL.revokeObjectURL(url);
-}
-</script>
+      const blob = new Blob([vcard], { type: "text/vcard;charset=utf-8" });
+      const url = URL.createObjectURL(blob);
+      const link = document.createElement("a");
+      link.href = url;
+      link.download = "Denford-Paradza.vcf";
+      link.click();
+      URL.revokeObjectURL(url);
+    }
+  </script>
 
 </body>
 </html>
